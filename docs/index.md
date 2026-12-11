@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.09
+## Updated on 2026.12.11
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## quant
